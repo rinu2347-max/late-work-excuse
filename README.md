@@ -1,5 +1,7 @@
 # Late Work Excuse
 
+> Sorry I'm late - my alarm and I are in couples therapy, and honestly, it's not going well.
+
 A one-line entry delivered by a tiny standard-library Python program.
 Run it with `python3 main.py`; it prints the entry and writes it to
 `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, or
